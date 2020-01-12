@@ -1,0 +1,2312 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html#pgpkeys
+Subject: PuTTY Download Keys and Signatures
+Date: Sun, 5 Jan 2020 16:09:23 -0000
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----"
+
+
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----
+Content-Type: text/html
+Content-ID: <frame-6C73E72A7424321F444D2A8C947A85B2@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html#pgpkeys
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"><html dir=3D=
+"ltr"><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-14ab27=
+89-ced4-46b1-a174-8a71399faa43@mhtml.blink" />
+<title>PuTTY Download Keys and Signatures</title>
+<link rel=3D"canonical" href=3D"https://www.chiark.greenend.org.uk/~sgtatha=
+m/putty/keys.html">
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://www.chiark.green=
+end.org.uk/~sgtatham/putty/sitestyle.css" title=3D"PuTTY Home Page Style">
+<link rel=3D"shortcut icon" href=3D"https://www.chiark.greenend.org.uk/~sgt=
+atham/putty/putty.ico">
+
+</head>
+<body>
+<h1 align=3D"center">PuTTY Download Keys and Signatures</h1>
+
+
+<p align=3D"center">
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/">Home</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/faq.html">FAQ=
+</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/feedback.html=
+">Feedback</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html"=
+>Licence</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/maillist.html=
+">Updates</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/mirrors.html"=
+>Mirrors</a>
+ |
+
+  <b>Keys</b>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/links.html">L=
+inks</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/team.html">Te=
+am</a>
+<br>
+Download:
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html">=
+Stable</a>
+ =C2=B7
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/snapshot.html=
+">Snapshot</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/docs.html">Do=
+cs</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/changes.html"=
+>Changes</a>
+ |
+
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/">Wi=
+shlist</a>
+</p>
+
+
+<ul>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys">Appendix E: PuTTY download keys and signatures</a>
+<ul>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-pubkey">E.1 Public keys</a></li>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-security">E.2 Security details</a>
+<ul>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-snapshot">E.2.1 The Development Snapshots key</a></li>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-release">E.2.2 The Releases key</a></li>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-contact">E.2.3 The Secure Contact Key</a></li>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-master">E.2.4 The Master Keys</a></li>
+</ul></li>
+<li><a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys.html=
+#pgpkeys-rollover">E.3 Key rollover</a></li>
+</ul></li>
+</ul>
+<h1><a name=3D"pgpkeys"></a><a name=3D"AE"></a>Appendix E: PuTTY download k=
+eys and signatures</h1>
+<p>
+<a name=3D"i0"></a>We create <a name=3D"i1"></a>GPG signatures for all the =
+PuTTY files distributed from our web site, so that users can be confident t=
+hat the files have not been tampered with. Here we identify our public keys=
+, and explain our signature policy so you can have an accurate idea of what=
+ each signature guarantees. This description is provided as both a web page=
+ on the PuTTY site, and an appendix in the PuTTY manual.
+</p>
+<p>
+As of release 0.58, all of the PuTTY executables contain fingerprint materi=
+al (usually accessed via the <a name=3D"i2"></a><code>-pgpfp</code> command=
+-line option), such that if you have an executable you trust, you can use i=
+t to establish a trust path, for instance to a newer version downloaded fro=
+m the Internet.
+</p>
+<p>
+As of release 0.67, the Windows executables and installer also contain buil=
+t-in signatures that are automatically verified by Windows' own mechanism (=
+=E2=80=98<a name=3D"i3"></a>Authenticode=E2=80=99). The keys used for that =
+are different, and are not covered here.
+</p>
+<p>
+(Note that none of the keys, signatures, etc mentioned here have anything t=
+o do with keys used with SSH - they are purely for verifying the origin of =
+files distributed by the PuTTY team.)
+</p>
+<h2><a name=3D"pgpkeys-pubkey"></a><a name=3D"SE.1"></a>E.1 Public keys</h2=
+>
+<p>
+We maintain multiple keys, stored with different levels of security due to =
+being used in different ways. See <a href=3D"https://www.chiark.greenend.or=
+g.uk/~sgtatham/putty/keys.html#pgpkeys-security">section E.2</a> below for =
+details.
+</p>
+<p>
+The keys we provide are:
+</p>
+<dl><dt>
+Snapshot Key
+</dt>
+<dd>
+Used to sign routine development builds of PuTTY: nightly snapshots, pre-re=
+leases, and sometimes also custom diagnostic builds we send to particular u=
+sers.
+</dd>
+<dt>
+Release Key
+</dt>
+<dd>
+Used to sign manually released versions of PuTTY.
+</dd>
+<dt>
+Secure Contact Key
+</dt>
+<dd>
+An encryption-capable key suitable for people to send confidential messages=
+ to the PuTTY team, e.g. reports of vulnerabilities.
+</dd>
+<dt>
+Master Key
+</dt>
+<dd>
+Used to tie all the above keys into the GPG web of trust. The Master Key si=
+gns all the other keys, and other GPG users have signed it in turn.
+</dd>
+</dl>
+<p>
+The current issue of those keys are available for download from the PuTTY w=
+ebsite, and are also available on PGP keyservers using the key IDs listed b=
+elow.
+</p>
+<dl><dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2=
+018.asc"><strong>Master Key</strong> (2018)</a>
+</dt>
+<dd>
+RSA, 4096-bit. Key ID: <code>76BC7FE4EBFD2D9E</code>. Fingerprint: <code>24=
+E1&nbsp;B1C5&nbsp;75EA&nbsp;3C9F&nbsp;F752&nbsp;&nbsp;A922&nbsp;76BC&nbsp;7=
+FE4&nbsp;EBFD&nbsp;2D9E</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-=
+2018.asc"><strong>Release Key</strong> (2018)</a>
+</dt>
+<dd>
+RSA, 3072-bit. Key ID: <code>6289A25F4AE8DA82</code>. Fingerprint: <code>E2=
+73&nbsp;94AC&nbsp;A3F9&nbsp;D904&nbsp;9522&nbsp;&nbsp;E054&nbsp;6289&nbsp;A=
+25F&nbsp;4AE8&nbsp;DA82</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot=
+-2018.asc"><strong>Snapshot Key</strong> (2018)</a>
+</dt>
+<dd>
+RSA, 3072-bit. Key ID: <code>38BA7229B7588FD1</code>. Fingerprint: <code>C9=
+2B&nbsp;52E9&nbsp;9AB6&nbsp;1DDA&nbsp;33DB&nbsp;&nbsp;2B7A&nbsp;38BA&nbsp;7=
+229&nbsp;B758&nbsp;8FD1</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-=
+2018.asc"><strong>Secure Contact Key</strong> (2018)</a>
+</dt>
+<dd>
+RSA, 3072-bit. Key ID: <code>657D487977F95C98</code>. Fingerprint: <code>A6=
+80&nbsp;0082&nbsp;2998&nbsp;6E46&nbsp;22CA&nbsp;&nbsp;0E43&nbsp;657D&nbsp;4=
+879&nbsp;77F9&nbsp;5C98</code>
+</dd>
+</dl>
+<h2><a name=3D"pgpkeys-security"></a><a name=3D"SE.2"></a>E.2 Security deta=
+ils</h2>
+<p>
+The various keys have various different security levels. This section expla=
+ins what those security levels are, and how far you can expect to trust eac=
+h key.
+</p>
+<h3><a name=3D"pgpkeys-snapshot"></a><a name=3D"SE.2.1"></a>E.2.1 The Devel=
+opment Snapshots key</h3>
+<p>
+The Development Snapshots private key is stored <em>without a passphrase</e=
+m>. This is necessary, because the snapshots are generated every night with=
+out human intervention, so nobody would be able to type a passphrase.
+</p>
+<p>
+The snapshots are built and signed on a team member's home computers, befor=
+e being uploaded to the web server from which you download them.
+</p>
+<p>
+Therefore, a signature from the Development Snapshots key <em>DOES</em> pro=
+tect you against:
+</p>
+<ul><li>
+People tampering with the PuTTY binaries between the PuTTY web site and you=
+.
+</li>
+<li>
+The maintainers of our web server attempting to abuse their root privilege =
+to tamper with the binaries.
+</li>
+</ul>
+<p>
+But it <em>DOES NOT</em> protect you against:
+</p>
+<ul><li>
+People tampering with the binaries before they are uploaded to our download=
+ servers.
+</li>
+<li>
+People tampering with the build machines so that the next set of binaries t=
+hey build will be malicious in some way.
+</li>
+<li>
+People stealing the unencrypted private key from the build machine it lives=
+ on.
+</li>
+</ul>
+<p>
+Of course, we take all reasonable precautions to guard the build machines. =
+But when you see a signature, you should always be certain of precisely wha=
+t it guarantees and precisely what it does not.
+</p>
+<h3><a name=3D"pgpkeys-release"></a><a name=3D"SE.2.2"></a>E.2.2 The Releas=
+es key</h3>
+<p>
+The Releases key is more secure: because it is only used at release time, t=
+o sign each release by hand, we can store it encrypted.
+</p>
+<p>
+The Releases private key is kept encrypted on the developers' own local mac=
+hines. So an attacker wanting to steal it would have to also steal the pass=
+phrase.
+</p>
+<h3><a name=3D"pgpkeys-contact"></a><a name=3D"SE.2.3"></a>E.2.3 The Secure=
+ Contact Key</h3>
+<p>
+The Secure Contact Key is stored with a similar level of security to the Re=
+lease Key: it is stored with a passphrase, and no automated script has acce=
+ss to it.
+</p>
+<h3><a name=3D"pgpkeys-master"></a><a name=3D"SE.2.4"></a>E.2.4 The Master =
+Keys</h3>
+<p>
+The Master Key signs almost nothing. Its purpose is to bind the other keys =
+together and certify that they are all owned by the same people and part of=
+ the same integrated setup. The only signatures produced by the Master Key,=
+ <em>ever</em>, should be the signatures on the other keys.
+</p>
+<p>
+The Master Key is especially long, and its private key and passphrase are s=
+tored with special care.
+</p>
+<p>
+We have collected some third-party signatures on the Master Key, in order t=
+o increase the chances that you can find a suitable trust path to them.
+</p>
+<p>
+We have uploaded our various keys to public keyservers, so that even if you=
+ don't know any of the people who have signed our keys, you can still be re=
+asonably confident that an attacker would find it hard to substitute fake k=
+eys on all the public keyservers at once.
+</p>
+<h2><a name=3D"pgpkeys-rollover"></a><a name=3D"SE.3"></a>E.3 Key rollover<=
+/h2>
+<p>
+Our current keys were generated in August 2018.
+</p>
+<p>
+Each new Master Key is signed with the old one, to show that it really is o=
+wned by the same people and not substituted by an attacker.
+</p>
+<p>
+Each new Master Key also signs the previous Release Keys, in case you're tr=
+ying to verify the signatures on a release prior to the rollover and can fi=
+nd a chain of trust to those keys from any of the people who have signed ou=
+r new Master Key.
+</p>
+<p>
+Each release is signed with the Release Key that was current at the time of=
+ release. We don't go back and re-sign old releases with newly generated ke=
+ys.
+</p>
+<p>
+The details of all previous keys are given here.
+</p>
+<p>
+<strong>Key generated in 2016</strong> (when we first introduced the Secure=
+ Contact Key)
+</p>
+<dl><dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-=
+2016.asc"><strong>Secure Contact Key</strong> (2016)</a>
+</dt>
+<dd>
+RSA, 2048-bit. Main key ID: <code>2048R/8A0AF00B</code> (long version: <cod=
+e>2048R/C4FCAAD08A0AF00B</code>). Encryption subkey ID: <code>2048R/50C2CF5=
+C</code> (long version: <code>2048R/9EB39CC150C2CF5C</code>). Fingerprint: =
+<code>8A26&nbsp;250E&nbsp;763F&nbsp;E359&nbsp;75F3&nbsp;&nbsp;118F&nbsp;C4F=
+C&nbsp;AAD0&nbsp;8A0A&nbsp;F00B</code>
+</dd>
+</dl>
+<p>
+<strong>Keys generated in the 2015 rollover</strong>
+</p>
+<dl><dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2=
+015.asc"><strong>Master Key</strong> (2015)</a>
+</dt>
+<dd>
+RSA, 4096-bit. Key ID: <code>4096R/04676F7C</code> (long version: <code>409=
+6R/AB585DC604676F7C</code>). Fingerprint: <code>440D&nbsp;E3B5&nbsp;B7A1&nb=
+sp;CA85&nbsp;B3CC&nbsp;&nbsp;1718&nbsp;AB58&nbsp;5DC6&nbsp;0467&nbsp;6F7C</=
+code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-=
+2015.asc"><strong>Release Key</strong> (2015)</a>
+</dt>
+<dd>
+RSA, 2048-bit. Key ID: <code>2048R/B43434E4</code> (long version: <code>204=
+8R/9DFE2648B43434E4</code>). Fingerprint: <code>0054&nbsp;DDAA&nbsp;8ADA&nb=
+sp;15D2&nbsp;768A&nbsp;&nbsp;6DE7&nbsp;9DFE&nbsp;2648&nbsp;B434&nbsp;34E4</=
+code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot=
+-2015.asc"><strong>Snapshot Key</strong> (2015)</a>
+</dt>
+<dd>
+RSA, 2048-bit. Key ID: <code>2048R/D15F7E8A</code> (long version: <code>204=
+8R/EEF20295D15F7E8A</code>). Fingerprint: <code>0A3B&nbsp;0048&nbsp;FE49&nb=
+sp;9B67&nbsp;A234&nbsp;&nbsp;FEB6&nbsp;EEF2&nbsp;0295&nbsp;D15F&nbsp;7E8A</=
+code>
+</dd>
+</dl>
+<p>
+<strong>Original keys generated in 2000</strong> (two sets, RSA and DSA)
+</p>
+<dl><dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-r=
+sa.asc"><strong>Master Key</strong> (original RSA)</a>
+</dt>
+<dd>
+RSA, 1024-bit. Key ID: <code>1024R/1E34AC41</code> (long version: <code>102=
+4R/9D5877BF1E34AC41</code>). Fingerprint: <code>8F&nbsp;15&nbsp;97&nbsp;DA&=
+nbsp;25&nbsp;30&nbsp;AB&nbsp;0D&nbsp;&nbsp;88&nbsp;D1&nbsp;92&nbsp;54&nbsp;=
+11&nbsp;CF&nbsp;0C&nbsp;4C</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-d=
+sa.asc"><strong>Master Key</strong> (original DSA)</a>
+</dt>
+<dd>
+DSA, 1024-bit. Key ID: <code>1024D/6A93B34E</code> (long version: <code>102=
+4D/4F5E6DF56A93B34E</code>). Fingerprint: <code>313C&nbsp;3E76&nbsp;4B74&nb=
+sp;C2C5&nbsp;F2AE&nbsp;&nbsp;83A8&nbsp;4F5E&nbsp;6DF5&nbsp;6A93&nbsp;B34E</=
+code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-=
+rsa.asc"><strong>Release Key</strong> (original RSA)</a>
+</dt>
+<dd>
+RSA, 1024-bit. Key ID: <code>1024R/B41CAE29</code> (long version: <code>102=
+4R/EF39CCC0B41CAE29</code>). Fingerprint: <code>AE&nbsp;65&nbsp;D3&nbsp;F7&=
+nbsp;85&nbsp;D3&nbsp;18&nbsp;E0&nbsp;&nbsp;3B&nbsp;0C&nbsp;9B&nbsp;02&nbsp;=
+FF&nbsp;3A&nbsp;81&nbsp;FE</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-=
+dsa.asc"><strong>Release Key</strong> (original DSA)</a>
+</dt>
+<dd>
+DSA, 1024-bit. Key ID: <code>1024D/08B0A90B</code> (long version: <code>102=
+4D/FECD6F3F08B0A90B</code>). Fingerprint: <code>00B1&nbsp;1009&nbsp;38E6&nb=
+sp;9800&nbsp;6518&nbsp;&nbsp;F0AB&nbsp;FECD&nbsp;6F3F&nbsp;08B0&nbsp;A90B</=
+code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot=
+-rsa.asc"><strong>Snapshot Key</strong> (original RSA)</a>
+</dt>
+<dd>
+RSA, 1024-bit. Key ID: <code>1024R/32B903A9</code> (long version: <code>102=
+4R/FAAED21532B903A9</code>). Fingerprint: <code>86&nbsp;8B&nbsp;1F&nbsp;79&=
+nbsp;9C&nbsp;F4&nbsp;7F&nbsp;BD&nbsp;&nbsp;8B&nbsp;1B&nbsp;D7&nbsp;8E&nbsp;=
+C6&nbsp;4E&nbsp;4C&nbsp;03</code>
+</dd>
+<dt>
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot=
+-dsa.asc"><strong>Snapshot Key</strong> (original DSA)</a>
+</dt>
+<dd>
+DSA, 1024-bit. Key ID: <code>1024D/7D3E4A00</code> (long version: <code>102=
+4D/165E56F77D3E4A00</code>). Fingerprint: <code>63DD&nbsp;8EF8&nbsp;32F5&nb=
+sp;D777&nbsp;9FF0&nbsp;&nbsp;2947&nbsp;165E&nbsp;56F7&nbsp;7D3E&nbsp;4A00</=
+code>
+</dd>
+</dl>
+
+
+
+
+<p></p><hr>
+If you want to comment on this web site, see the
+<a href=3D"https://www.chiark.greenend.org.uk/~sgtatham/putty/feedback.html=
+">Feedback page</a>.
+<br>
+
+(last modified on <!--LASTMOD-->Mon Mar 18 00:43:00 2019<!--END-->)
+
+<iframe frameborder=3D"0" scrolling=3D"no" style=3D"background-color: trans=
+parent; border: 0px; display: none;"></iframe><div id=3D"GOOGLE_INPUT_CHEXT=
+_FLAG" input=3D"" input_stat=3D"{&quot;tlang&quot;:true,&quot;tsbc&quot;:tr=
+ue,&quot;pun&quot;:true,&quot;mk&quot;:true,&quot;ss&quot;:true}" style=3D"=
+display: none;"></div></body><editor-card style=3D"animation: initial; tran=
+sition: initial; color: initial; font: initial; font-feature-settings: init=
+ial; font-kerning: initial; font-optical-sizing: initial; font-variation-se=
+ttings: initial; text-orientation: initial; text-rendering: initial; -webki=
+t-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientatio=
+n: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: ini=
+tial; place-content: initial; place-items: initial; place-self: initial; al=
+ignment-baseline: initial; backdrop-filter: initial; backface-visibility: i=
+nitial; background: initial; background-blend-mode: initial; baseline-shift=
+: initial; block-size: initial; border-block-end: initial; border-block-sta=
+rt: initial; border: initial; border-radius: initial; border-collapse: init=
+ial; border-inline-end: initial; border-inline-start: initial; bottom: init=
+ial; box-shadow: initial; box-sizing: initial; break-after: initial; break-=
+before: initial; break-inside: initial; buffered-rendering: initial; captio=
+n-side: initial; caret-color: initial; clear: initial; clip: initial; clip-=
+path: initial; clip-rule: initial; color-interpolation: initial; color-inte=
+rpolation-filters: initial; color-rendering: initial; columns: initial; col=
+umn-fill: initial; gap: initial; column-rule: initial; column-span: initial=
+; contain: initial; content: initial; counter-increment: initial; counter-r=
+eset: initial; cursor: initial; cx: initial; cy: initial; d: initial; displ=
+ay: initial; dominant-baseline: initial; empty-cells: initial; fill: initia=
+l; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initia=
+l; flex-flow: initial; float: initial; flood-color: initial; flood-opacity:=
+ initial; grid: initial; grid-area: initial; height: initial; hyphens: init=
+ial; image-rendering: initial; inline-size: initial; isolation: initial; le=
+ft: 0px; letter-spacing: initial; lighting-color: initial; line-break: init=
+ial; list-style: initial; margin-block-end: initial; margin-block-start: in=
+itial; margin: initial; margin-inline-end: initial; margin-inline-start: in=
+itial; marker: initial; mask: initial; mask-type: initial; max-block-size: =
+initial; max-height: initial; max-inline-size: initial; max-width: initial;=
+ min-block-size: initial; min-height: initial; min-inline-size: initial; mi=
+n-width: initial; mix-blend-mode: initial; object-fit: initial; object-posi=
+tion: initial; offset: initial; opacity: initial; order: initial; orphans: =
+initial; outline: initial; outline-offset: initial; overflow-anchor: initia=
+l; overflow-wrap: initial; overflow: initial; overscroll-behavior-block: in=
+itial; overscroll-behavior-inline: initial; overscroll-behavior: initial; p=
+adding-block-end: initial; padding-block-start: initial; padding: initial; =
+padding-inline-end: initial; padding-inline-start: initial; page: initial; =
+paint-order: initial; perspective: initial; perspective-origin: initial; po=
+inter-events: initial; position: absolute; quotes: initial; r: initial; res=
+ize: initial; right: initial; rx: initial; ry: initial; scroll-behavior: in=
+itial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-=
+inline: initial; scroll-padding-block: initial; scroll-padding: initial; sc=
+roll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop:=
+ initial; scroll-snap-type: initial; shape-image-threshold: initial; shape-=
+margin: initial; shape-outside: initial; shape-rendering: initial; size: in=
+itial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: =
+initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-line=
+cap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-=
+opacity: initial; stroke-width: initial; tab-size: initial; table-layout: i=
+nitial; text-align: initial; text-align-last: initial; text-anchor: initial=
+; text-combine-upright: initial; text-decoration: initial; text-decoration-=
+skip-ink: initial; text-indent: initial; text-overflow: initial; text-shado=
+w: initial; text-size-adjust: initial; text-transform: initial; text-underl=
+ine-position: initial; top: 0px; touch-action: initial; transform: initial;=
+ transform-box: initial; transform-origin: initial; transform-style: initia=
+l; user-select: initial; vector-effect: initial; vertical-align: initial; v=
+isibility: initial; -webkit-app-region: initial; -webkit-appearance: initia=
+l; border-spacing: initial; -webkit-border-image: initial; -webkit-box-alig=
+n: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: i=
+nitial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -web=
+kit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: in=
+itial; -webkit-font-size-delta: initial; -webkit-highlight: initial; -webki=
+t-hyphenate-character: initial; -webkit-line-break: initial; -webkit-line-c=
+lamp: initial; -webkit-margin-collapse: initial; -webkit-margin-bottom-coll=
+apse: initial; -webkit-margin-top-collapse: initial; -webkit-mask-box-image=
+: initial; -webkit-mask: initial; -webkit-mask-composite: initial; -webkit-=
+perspective-origin-x: initial; -webkit-perspective-origin-y: initial; -webk=
+it-print-color-adjust: initial; -webkit-rtl-ordering: initial; -webkit-ruby=
+-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-comb=
+ine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-emp=
+hasis: initial; -webkit-text-emphasis-position: initial; -webkit-text-fill-=
+color: initial; -webkit-text-security: initial; -webkit-text-stroke: initia=
+l; -webkit-transform-origin-x: initial; -webkit-transform-origin-y: initial=
+; -webkit-transform-origin-z: initial; -webkit-user-drag: initial; -webkit-=
+user-modify: initial; white-space: initial; widows: initial; width: initial=
+; will-change: initial; word-break: initial; word-spacing: initial; x: init=
+ial; y: initial; z-index: auto;"></editor-card></html>
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-14ab2789-ced4-46b1-a174-8a71399faa43@mhtml.blink
+
+@charset "utf-8";
+
+.editorbx-css-0 { overflow: hidden !important; }
+
+@keyframes editorbx-css-1 {=20
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes editorbx-css-2 {=20
+  0% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+@keyframes editorbx-css-3 {=20
+  0% { transform: translate3d(-10px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-4 {=20
+  0% { transform: translate3d(-20px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-5 {=20
+  0% { transform: translate3d(-40px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-6 {=20
+  0% { transform: translate3d(-400px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-7 {=20
+  0% { transform: translate3d(10px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-8 {=20
+  0% { transform: translate3d(20px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-9 {=20
+  0% { transform: translate3d(40px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-10 {=20
+  0% { transform: translate3d(400px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-11 {=20
+  0% { transform: translate3d(0px, 10px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-12 {=20
+  0% { transform: translate3d(0px, 20px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-13 {=20
+  0% { transform: translate3d(0px, -10px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-14 {=20
+  0% { transform: translate3d(0px, -20px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-15 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(10px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-16 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(20px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-17 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(40px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-18 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(400px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-19 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-10px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-20 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-20px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-21 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-40px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-22 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-400px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-23 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, -10px, 0px); }
+}
+
+@keyframes editorbx-css-24 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, -20px, 0px); }
+}
+
+@keyframes editorbx-css-25 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 10px, 0px); }
+}
+
+@keyframes editorbx-css-26 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 20px, 0px); }
+}
+
+@keyframes editorbx-css-27 {=20
+  0% { transform: scale3d(0.98, 0.98, 1); }
+  100% { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes editorbx-css-28 {=20
+  0% { transform: scale3d(1, 1, 1); }
+  100% { transform: scale3d(0.98, 0.98, 1); }
+}
+
+@keyframes editorbx-css-29 {=20
+  0% { transform: scale3d(1.03, 1.03, 1); }
+  100% { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes editorbx-css-30 {=20
+  0% { transform: scale3d(1, 1, 1); }
+  100% { transform: scale3d(1.03, 1.03, 1); }
+}
+
+@keyframes editorbx-css-31 {=20
+  0% { transform: rotateZ(0deg); }
+  100% { transform: rotateZ(90deg); }
+}
+
+@keyframes editorbx-css-32 {=20
+  0% { transform: rotateZ(0deg); }
+  100% { transform: rotateZ(-90deg); }
+}
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-light.woff") format=
+("woff"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semilight.woff"=
+) format("woff"); font-weight: 300; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-regular.woff") fo=
+rmat("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semibold.woff") =
+format("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-lig=
+ht.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-arabic/segoeui-light.woff") format("woff"); fo=
+nt-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-sem=
+ilight.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-arabic/segoeui-semilight.woff") format("wo=
+ff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-reg=
+ular.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-arabic/segoeui-regular.woff") format("woff")=
+; font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-sem=
+ibold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/segoeui-arabic/segoeui-semibold.woff") format("woff=
+"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-cyrillic/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-light.woff2") format("woff2"), url("https://static2.sharepointonl=
+ine.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-light.woff")=
+ format("woff"); font-weight: 100; font-style: normal; font-display: swap; =
+}
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-semilight.woff2") format("woff2"), url("https://static2.sharepoin=
+tonline.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-semiligh=
+t.woff") format("woff"); font-weight: 300; font-style: normal; font-display=
+: swap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-regular.woff2") format("woff2"), url("https://static2.sharepointo=
+nline.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-regular.wo=
+ff") format("woff"); font-weight: 400; font-style: normal; font-display: sw=
+ap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-semibold.woff2") format("woff2"), url("https://static2.sharepoint=
+online.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-semibold.=
+woff") format("woff"); font-weight: 600; font-style: normal; font-display: =
+swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-light=
+.woff2") format("woff2"), url("https://static2.sharepointonline.com/files/f=
+abric/assets/fonts/segoeui-greek/segoeui-light.woff") format("woff"); font-=
+weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-semil=
+ight.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-greek/segoeui-semilight.woff") format("woff"=
+); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-regul=
+ar.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-greek/segoeui-regular.woff") format("woff"); f=
+ont-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-semib=
+old.woff2") format("woff2"), url("https://static2.sharepointonline.com/file=
+s/fabric/assets/fonts/segoeui-greek/segoeui-semibold.woff") format("woff");=
+ font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-lig=
+ht.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-hebrew/segoeui-light.woff") format("woff"); fo=
+nt-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-sem=
+ilight.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-hebrew/segoeui-semilight.woff") format("wo=
+ff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-reg=
+ular.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-hebrew/segoeui-regular.woff") format("woff")=
+; font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-sem=
+ibold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/segoeui-hebrew/segoeui-semibold.woff") format("woff=
+"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-light.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-light.woff") format=
+("woff"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-semilight.woff2") format("woff2"), url("https://static2.sharepointonli=
+ne.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-semilight.woff"=
+) format("woff"); font-weight: 300; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-regular.woff2") format("woff2"), url("https://static2.sharepointonline=
+.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-regular.woff") fo=
+rmat("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-semibold.woff2") format("woff2"), url("https://static2.sharepointonlin=
+e.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-semibold.woff") =
+format("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI Light"), url("https://static2.sharepointonline.com/files/fabric/assets/=
+fonts/segoeui-westeuropean/segoeui-light.woff2") format("woff2"), url("http=
+s://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuro=
+pean/segoeui-light.woff") format("woff"); font-weight: 100; font-style: nor=
+mal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI SemiLight"), url("https://static2.sharepointonline.com/files/fabric/ass=
+ets/fonts/segoeui-westeuropean/segoeui-semilight.woff2") format("woff2"), u=
+rl("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-=
+westeuropean/segoeui-semilight.woff") format("woff"); font-weight: 300; fon=
+t-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI"), url("https://static2.sharepointonline.com/files/fabric/assets/fonts/=
+segoeui-westeuropean/segoeui-regular.woff2") format("woff2"), url("https://=
+static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuropean=
+/segoeui-regular.woff") format("woff"); font-weight: 400; font-style: norma=
+l; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI SemiBold"), url("https://static2.sharepointonline.com/files/fabric/asse=
+ts/fonts/segoeui-westeuropean/segoeui-semibold.woff2") format("woff2"), url=
+("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-we=
+steuropean/segoeui-semibold.woff") format("woff"); font-weight: 600; font-s=
+tyle: normal; font-display: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-light.woff2") format("woff2"), url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-light.wo=
+ff") format("woff"); font-weight: 100; font-style: normal; font-display: sw=
+ap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-semilight.woff2") format("woff2"), url("https://=
+static2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-semi=
+light.woff") format("woff"); font-weight: 300; font-style: normal; font-dis=
+play: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-regular.woff2") format("woff2"), url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-regula=
+r.woff") format("woff"); font-weight: 400; font-style: normal; font-display=
+: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-semibold.woff2") format("woff2"), url("https://s=
+tatic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-semib=
+old.woff") format("woff"); font-weight: 600; font-style: normal; font-displ=
+ay: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-armenian/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-armenian/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-armenian/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-armenian/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-georgian/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-georgian/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-georgian/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-georgian/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semilight.woff"=
+) format("woff"); font-weight: 100; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-bold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-bold.woff") format("=
+woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+.editorbx-css-33 { animation-name: editorbx-css-1, editorbx-css-11; animati=
+on-duration: 0.367s; animation-timing-function: cubic-bezier(0.1, 0.9, 0.2,=
+ 1); animation-fill-mode: both; }
+
+.editorbx-css-34 { animation-name: editorbx-css-1, editorbx-css-13; animati=
+on-duration: 0.367s; animation-timing-function: cubic-bezier(0.1, 0.9, 0.2,=
+ 1); animation-fill-mode: both; }
+
+.editorbx-css-35 { animation-name: editorbx-css-1, editorbx-css-7; animatio=
+n-duration: 0.367s; animation-timing-function: cubic-bezier(0.1, 0.9, 0.2, =
+1); animation-fill-mode: both; }
+
+.editorbx-css-36 { animation-name: editorbx-css-1, editorbx-css-3; animatio=
+n-duration: 0.367s; animation-timing-function: cubic-bezier(0.1, 0.9, 0.2, =
+1); animation-fill-mode: both; }
+
+@keyframes editorbx-css-37 {=20
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes editorbx-css-38 {=20
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes editorbx-css-39 {=20
+  0% { transform: scale3d(1.15, 1.15, 1); }
+  100% { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes editorbx-css-40 {=20
+  0% { transform: scale3d(1, 1, 1); }
+  100% { transform: scale3d(0.9, 0.9, 1); }
+}
+
+@keyframes editorbx-css-41 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-48px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-42 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(48px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-43 {=20
+  0% { transform: translate3d(48px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-44 {=20
+  0% { transform: translate3d(-48px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-45 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, -48px, 0px); }
+}
+
+@keyframes editorbx-css-46 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 48px, 0px); }
+}
+
+@keyframes editorbx-css-47 {=20
+  0% { transform: translate3d(0px, 48px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-48 {=20
+  0% { transform: translate3d(0px, -48px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-49 {=20
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes editorbx-css-50 {=20
+  0% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+@keyframes editorbx-css-51 {=20
+  0% { transform: translate3d(-10px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-52 {=20
+  0% { transform: translate3d(-20px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-53 {=20
+  0% { transform: translate3d(-40px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-54 {=20
+  0% { transform: translate3d(-400px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-55 {=20
+  0% { transform: translate3d(10px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-56 {=20
+  0% { transform: translate3d(20px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-57 {=20
+  0% { transform: translate3d(40px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-58 {=20
+  0% { transform: translate3d(400px, 0px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-59 {=20
+  0% { transform: translate3d(0px, 10px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-60 {=20
+  0% { transform: translate3d(0px, 20px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-61 {=20
+  0% { transform: translate3d(0px, -10px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-62 {=20
+  0% { transform: translate3d(0px, -20px, 0px); }
+  100% { transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-63 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(10px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-64 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(20px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-65 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(40px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-66 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(400px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-67 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-10px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-68 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-20px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-69 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-40px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-70 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-400px, 0px, 0px); }
+}
+
+@keyframes editorbx-css-71 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, -10px, 0px); }
+}
+
+@keyframes editorbx-css-72 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, -20px, 0px); }
+}
+
+@keyframes editorbx-css-73 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 10px, 0px); }
+}
+
+@keyframes editorbx-css-74 {=20
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 20px, 0px); }
+}
+
+@keyframes editorbx-css-75 {=20
+  0% { transform: scale3d(0.98, 0.98, 1); }
+  100% { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes editorbx-css-76 {=20
+  0% { transform: scale3d(1, 1, 1); }
+  100% { transform: scale3d(0.98, 0.98, 1); }
+}
+
+@keyframes editorbx-css-77 {=20
+  0% { transform: scale3d(1.03, 1.03, 1); }
+  100% { transform: scale3d(1, 1, 1); }
+}
+
+@keyframes editorbx-css-78 {=20
+  0% { transform: scale3d(1, 1, 1); }
+  100% { transform: scale3d(1.03, 1.03, 1); }
+}
+
+@keyframes editorbx-css-79 {=20
+  0% { transform: rotateZ(0deg); }
+  100% { transform: rotateZ(90deg); }
+}
+
+@keyframes editorbx-css-80 {=20
+  0% { transform: rotateZ(0deg); }
+  100% { transform: rotateZ(-90deg); }
+}
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-light.woff") format=
+("woff"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semilight.woff"=
+) format("woff"); font-weight: 300; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-regular.woff") fo=
+rmat("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semibold.woff") =
+format("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-lig=
+ht.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-arabic/segoeui-light.woff") format("woff"); fo=
+nt-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-sem=
+ilight.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-arabic/segoeui-semilight.woff") format("wo=
+ff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-reg=
+ular.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-arabic/segoeui-regular.woff") format("woff")=
+; font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Arabic)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-arabic/segoeui-sem=
+ibold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/segoeui-arabic/segoeui-semibold.woff") format("woff=
+"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-cyrillic/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Cyrillic)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-cyrillic/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-cyrillic/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-light.woff2") format("woff2"), url("https://static2.sharepointonl=
+ine.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-light.woff")=
+ format("woff"); font-weight: 100; font-style: normal; font-display: swap; =
+}
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-semilight.woff2") format("woff2"), url("https://static2.sharepoin=
+tonline.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-semiligh=
+t.woff") format("woff"); font-weight: 300; font-style: normal; font-display=
+: swap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-regular.woff2") format("woff2"), url("https://static2.sharepointo=
+nline.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-regular.wo=
+ff") format("woff"); font-weight: 400; font-style: normal; font-display: sw=
+ap; }
+
+@font-face { font-family: "Segoe UI Web (East European)"; src: url("https:/=
+/static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-easteuropea=
+n/segoeui-semibold.woff2") format("woff2"), url("https://static2.sharepoint=
+online.com/files/fabric/assets/fonts/segoeui-easteuropean/segoeui-semibold.=
+woff") format("woff"); font-weight: 600; font-style: normal; font-display: =
+swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-light=
+.woff2") format("woff2"), url("https://static2.sharepointonline.com/files/f=
+abric/assets/fonts/segoeui-greek/segoeui-light.woff") format("woff"); font-=
+weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-semil=
+ight.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-greek/segoeui-semilight.woff") format("woff"=
+); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-regul=
+ar.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-greek/segoeui-regular.woff") format("woff"); f=
+ont-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Greek)"; src: url("https://static2=
+.sharepointonline.com/files/fabric/assets/fonts/segoeui-greek/segoeui-semib=
+old.woff2") format("woff2"), url("https://static2.sharepointonline.com/file=
+s/fabric/assets/fonts/segoeui-greek/segoeui-semibold.woff") format("woff");=
+ font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-lig=
+ht.woff2") format("woff2"), url("https://static2.sharepointonline.com/files=
+/fabric/assets/fonts/segoeui-hebrew/segoeui-light.woff") format("woff"); fo=
+nt-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-sem=
+ilight.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-hebrew/segoeui-semilight.woff") format("wo=
+ff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-reg=
+ular.woff2") format("woff2"), url("https://static2.sharepointonline.com/fil=
+es/fabric/assets/fonts/segoeui-hebrew/segoeui-regular.woff") format("woff")=
+; font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Hebrew)"; src: url("https://static=
+2.sharepointonline.com/files/fabric/assets/fonts/segoeui-hebrew/segoeui-sem=
+ibold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/segoeui-hebrew/segoeui-semibold.woff") format("woff=
+"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-light.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-light.woff") format=
+("woff"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-semilight.woff2") format("woff2"), url("https://static2.sharepointonli=
+ne.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-semilight.woff"=
+) format("woff"); font-weight: 300; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-regular.woff2") format("woff2"), url("https://static2.sharepointonline=
+.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-regular.woff") fo=
+rmat("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Vietnamese)"; src: url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-vietnamese/seg=
+oeui-semibold.woff2") format("woff2"), url("https://static2.sharepointonlin=
+e.com/files/fabric/assets/fonts/segoeui-vietnamese/segoeui-semibold.woff") =
+format("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI Light"), url("https://static2.sharepointonline.com/files/fabric/assets/=
+fonts/segoeui-westeuropean/segoeui-light.woff2") format("woff2"), url("http=
+s://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuro=
+pean/segoeui-light.woff") format("woff"); font-weight: 100; font-style: nor=
+mal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI SemiLight"), url("https://static2.sharepointonline.com/files/fabric/ass=
+ets/fonts/segoeui-westeuropean/segoeui-semilight.woff2") format("woff2"), u=
+rl("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-=
+westeuropean/segoeui-semilight.woff") format("woff"); font-weight: 300; fon=
+t-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI"), url("https://static2.sharepointonline.com/files/fabric/assets/fonts/=
+segoeui-westeuropean/segoeui-regular.woff2") format("woff2"), url("https://=
+static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-westeuropean=
+/segoeui-regular.woff") format("woff"); font-weight: 400; font-style: norma=
+l; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (West European)"; src: local("Segoe=
+ UI SemiBold"), url("https://static2.sharepointonline.com/files/fabric/asse=
+ts/fonts/segoeui-westeuropean/segoeui-semibold.woff2") format("woff2"), url=
+("https://static2.sharepointonline.com/files/fabric/assets/fonts/segoeui-we=
+steuropean/segoeui-semibold.woff") format("woff"); font-weight: 600; font-s=
+tyle: normal; font-display: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-light.woff2") format("woff2"), url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-light.wo=
+ff") format("woff"); font-weight: 100; font-style: normal; font-display: sw=
+ap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-semilight.woff2") format("woff2"), url("https://=
+static2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-semi=
+light.woff") format("woff"); font-weight: 300; font-style: normal; font-dis=
+play: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-regular.woff2") format("woff2"), url("https://st=
+atic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-regula=
+r.woff") format("woff"); font-weight: 400; font-style: normal; font-display=
+: swap; }
+
+@font-face { src: url("https://static2.sharepointonline.com/files/fabric/as=
+sets/fonts/selawik/selawik-semibold.woff2") format("woff2"), url("https://s=
+tatic2.sharepointonline.com/files/fabric/assets/fonts/selawik/selawik-semib=
+old.woff") format("woff"); font-weight: 600; font-style: normal; font-displ=
+ay: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-armenian/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-armenian/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-armenian/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Armenian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-armenian/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-armenian/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-light.woff2") format("woff2"), url("https://static2.sharepointonline.com/f=
+iles/fabric/assets/fonts/segoeui-georgian/segoeui-light.woff") format("woff=
+"); font-weight: 100; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/segoeui-georgian/segoeui-semilight.woff") form=
+at("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-regular.woff2") format("woff2"), url("https://static2.sharepointonline.com=
+/files/fabric/assets/fonts/segoeui-georgian/segoeui-regular.woff") format("=
+woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Segoe UI Web (Georgian)"; src: url("https://stat=
+ic2.sharepointonline.com/files/fabric/assets/fonts/segoeui-georgian/segoeui=
+-semibold.woff2") format("woff2"), url("https://static2.sharepointonline.co=
+m/files/fabric/assets/fonts/segoeui-georgian/segoeui-semibold.woff") format=
+("woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-semilight.woff2") format("woff2"), url("https://static2.sharepointonline.c=
+om/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-semilight.woff"=
+) format("woff"); font-weight: 100; font-style: normal; font-display: swap;=
+ }
+
+@font-face { font-family: "Leelawadee UI Web"; src: url("https://static2.sh=
+arepointonline.com/files/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui=
+-bold.woff2") format("woff2"), url("https://static2.sharepointonline.com/fi=
+les/fabric/assets/fonts/leelawadeeui-thai/leelawadeeui-bold.woff") format("=
+woff"); font-weight: 600; font-style: normal; font-display: swap; }
+
+.editorbx-root-81 { display: inline-block; }
+
+.editorbx-placeholder-82 { width: 1em; }
+
+.editorbx-image-83 { overflow: hidden; }
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.chiark.greenend.org.uk/~sgtatham/putty/sitestyle.css
+
+@charset "utf-8";
+
+body { background: white; color: black; }
+
+h1, h2, h3 { font-weight: bold; }
+
+h1 { font-size: 134%; }
+
+h2 { font-size: 117%; }
+
+h3 { font-size: 100%; }
+
+.mirrorwarning { font-size: small; }
+
+.release { background-color: rgba(0, 255, 0, 0.2); }
+
+.prerelease { background-color: rgba(255, 255, 0, 0.2); }
+
+.snapshot { background-color: rgba(255, 64, 0, 0.2); }
+
+table { border-collapse: collapse; }
+
+td { padding-top: 0.2em; padding-bottom: 0.2em; padding-right: 2em; }
+
+.buildtype { display: block; font-weight: bold; margin-top: 1em; }
+
+.downloadheading { font-weight: bold; margin-top: 0.8em; }
+
+.downloadrow { margin-top: 0.2em; margin-bottom: 0.2em; }
+
+.downloadname { display: inline-block; max-width: 18vw; width: 8em; vertica=
+l-align: middle; }
+
+.downloadfile { display: inline-block; max-width: 36vw; width: 16em; vertic=
+al-align: middle; }
+
+.downloadftp { display: inline-block; max-width: 18vw; width: 8em; vertical=
+-align: middle; }
+
+.downloadsig { display: inline-block; max-width: 18vw; width: 8em; vertical=
+-align: middle; }
+
+.downloadgitlink { display: inline-block; vertical-align: middle; }
+
+.downloadtop { margin: 24px 24px 0px; padding: 24px; border: 2px solid blac=
+k; border-top-left-radius: 1em; border-top-right-radius: 1em; }
+
+.downloadbottom { margin: 0px 24px 24px; padding: 24px; border-width: 0px 2=
+px 2px; border-right-style: solid; border-bottom-style: solid; border-left-=
+style: solid; border-right-color: black; border-bottom-color: black; border=
+-left-color: black; border-image: initial; border-top-style: initial; borde=
+r-top-color: initial; border-bottom-left-radius: 1em; border-bottom-right-r=
+adius: 1em; }
+
+.downloadbottom p:first-child { margin-top: 0px; }
+
+.downloadbottom h3:first-child { margin-top: 0px; }
+
+.downloadbottom div.downloadheading:first-child { margin-top: 0px; }
+
+.downloadinsecuretopcolour { background-color: rgba(200, 40, 0, 0.1); }
+
+.downloadinsecurebotcolour { background-color: rgba(200, 40, 0, 0.04); }
+
+.downloadoldertopcolour { background-color: rgba(200, 200, 0, 0.1); }
+
+.downloadolderbotcolour { background-color: rgba(200, 200, 0, 0.04); }
+
+.downloadlatesttopcolour { background-color: rgba(0, 255, 0, 0.1); }
+
+.downloadlatestbotcolour { background-color: rgba(0, 255, 0, 0.04); }
+
+.downloadprereltopcolour { background-color: rgba(0, 192, 255, 0.1); }
+
+.downloadprerelbotcolour { background-color: rgba(0, 192, 255, 0.04); }
+
+.downloadsnapshottopcolour { background-color: rgba(0, 0, 255, 0.1); }
+
+.downloadsnapshotbotcolour { background-color: rgba(0, 0, 255, 0.04); }
+
+.securityboxtop { margin: 24px 24px 0px; padding: 24px; border: 4px solid b=
+lack; background-color: rgba(255, 0, 0, 0.3); border-top-left-radius: 1em; =
+border-top-right-radius: 1em; }
+
+.securityboxbottom { margin: 0px 24px 24px; padding: 24px; border-width: 0p=
+x 4px 4px; border-right-style: solid; border-bottom-style: solid; border-le=
+ft-style: solid; border-right-color: black; border-bottom-color: black; bor=
+der-left-color: black; border-image: initial; background-color: rgba(255, 0=
+, 0, 0.1); border-top-style: initial; border-top-color: initial; border-bot=
+tom-left-radius: 1em; border-bottom-right-radius: 1em; }
+
+.securityboxbottomfirst { margin-top: 0px; }
+
+.securityboxbottomlast { margin-bottom: 0px; }
+
+.inlineblock { display: inline-block; vertical-align: middle; }
+
+.searchedit { max-width: 85vw; width: 32em; }
+
+.missing { margin-left: 10%; margin-right: 10%; margin-bottom: 5%; border: =
+medium solid red; padding: 3%; background-color: rgb(255, 204, 204); }
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----
+Content-Type: text/html
+Content-ID: <frame-83B0F3A8D6195351AC79D5FF82BD1EDC@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-780ad0=
+bf-6e5f-4ace-8768-44b979e61d6f@mhtml.blink" /></head><body></body></html>
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-780ad0bf-6e5f-4ace-8768-44b979e61d6f@mhtml.blink
+
+@charset "utf-8";
+
+html body { border: 0px; margin: 0px; padding: 0px; }
+
+html, body { overflow: hidden; }
+
+.ita-st-c { position: absolute; z-index: 701; background-color: white; box-=
+shadow: rgb(102, 102, 102) 1px 4px 15px; height: 580px; top: 0px; }
+
+.ita-st-c.ita-kd-ie { border: 1px solid rgb(204, 204, 204); }
+
+.ita-st-around { font-family: arial, sans-serif; font-size: 13px; line-heig=
+ht: 1.5; padding: 30px 0px 14px 30px; width: 790px; margin: auto; user-sele=
+ct: none; }
+
+.ita-st-topbar { padding: 20px; border-bottom: 1px solid rgb(229, 229, 229)=
+; }
+
+.ita-st-title { font-size: 20px; display: inline-block; user-select: none; =
+vertical-align: top; margin-right: 1px; }
+
+.ita-st-bg-div { background-color: white; opacity: 0.5; z-index: 700; posit=
+ion: absolute; top: 0px; left: 0px; }
+
+.ita-st-close { position: absolute; overflow: hidden; cursor: pointer; line=
+-height: 0; top: 20px; right: 11px; }
+
+.ita-st-close-span { background: url("https://www.gstatic.com/inputtools/im=
+ages/ita_sprite8.png") -670px -18px no-repeat; width: 14px; height: 14px; o=
+pacity: 0.667; display: block; }
+
+.ita-st-close-span-hover { opacity: 0.9; }
+
+.ita-st-logo { top: 20px; height: 40px; width: 226px; vertical-align: middl=
+e; }
+
+.ita-st-options { height: 400px; }
+
+.ita-st-selection-title { font-size: 15px; margin: 0px 0px 10px; font-weigh=
+t: normal; padding: 0px; }
+
+.ita-st-selected-title { font-size: 15px; margin: 0px 0px 10px; font-weight=
+: normal; padding: 0px; }
+
+.ita-st-selection { width: 350px; float: left; height: 100%; }
+
+.ita-st-inputtools-tree, .ita-st-selected-tree { border: 1px solid rgb(224,=
+ 224, 224); border-radius: 2px; height: 340px; overflow: hidden scroll; pad=
+ding: 6px; transition: all 0.2s ease-out 0s; }
+
+.ita-st-inputtools-tree-hover, .ita-st-selected-tree-hover { border-color: =
+rgb(170, 170, 170); box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 2px; }
+
+.ita-st-select-remove { float: left; height: 100%; width: 30px; position: r=
+elative; }
+
+.ita-st-remove-control { height: 50px; width: 16px; position: relative; top=
+: 50%; left: 18%; }
+
+.ita-st-save-cancel-button { background-image: -webkit-linear-gradient(top,=
+ whitesmoke, rgb(241, 241, 241)); color: rgb(68, 68, 68); border: 1px solid=
+ rgba(0, 0, 0, 0.1); border-radius: 2px; font-size: 11px; height: 29px; lin=
+e-height: 11px; min-width: 54px; box-sizing: border-box; }
+
+.ita-st-save-disabled { background: rgb(77, 144, 254); opacity: 0.5; }
+
+.ita-st-save-button { background-color: rgb(53, 122, 232); background-image=
+: linear-gradient(rgb(77, 144, 254), rgb(53, 122, 232)); color: white; }
+
+.ita-st-cancel-button { background-color: whitesmoke; background-image: -we=
+bkit-linear-gradient(top, whitesmoke, rgb(241, 241, 241)); }
+
+.ita-st-save-cancel { border-top: 1px solid rgb(229, 229, 229); padding: 20=
+px 11px 20px 20px; text-align: right; }
+
+.ita-st-selected { float: right; width: 390px; height: 100%; }
+
+.ita-st-selected-tree { float: left; width: 336px; }
+
+.ita-st-up-down-control { float: right; height: 100%; width: 30px; position=
+: relative; right: 4px; }
+
+.ita-st-up, .ita-st-down, .ita-st-left, .ita-st-right { background-image: u=
+rl("https://ssl.gstatic.com/inputtools/images/flat_property_icons.png"); di=
+splay: block; margin: auto; cursor: pointer; }
+
+.ita-st-left, .ita-st-right { height: 12px; width: 16px; }
+
+.ita-st-up, .ita-st-down { height: 16px; width: 12px; }
+
+.ita-st-left { background-position: 0px -70px; }
+
+.ita-st-right { background-position: 2px -40px; }
+
+.ita-st-up { background-position: 0px -100px; }
+
+.ita-st-down { background-position: 0px -130px; }
+
+.goog-tree-root { outline: none; }
+
+.goog-tree-row { border-radius: 4px; height: 25px; line-height: 25px; white=
+-space: nowrap; cursor: pointer; transition: background 0.05s ease-out 0s; =
+}
+
+.goog-tree-row.selected { color: rgb(34, 34, 34); background: rgb(224, 224,=
+ 224); }
+
+.goog-tree-item.ita-kd-disabled .goog-tree-row { background: none; opacity:=
+ 0.5; cursor: default; }
+
+.goog-tree-row.focused { background-color: highlight; color: highlighttext;=
+ }
+
+.goog-tree-children { background-repeat: repeat-y; font: 400 16px Arial; ba=
+ckground-image: url("image/I.png") !important; }
+
+.goog-tree-children-nolines { font: 400 16px Arial; }
+
+.goog-tree-icon { background-image: url("https://ssl.gstatic.com/inputtools=
+/images/flat_property_icons.png"); }
+
+.goog-tree-expand-icon { cursor: default; height: 16px; vertical-align: mid=
+dle; width: 16px; }
+
+.goog-tree-expand-icon-plus { background-position: 0px -157px; width: 19px;=
+ }
+
+.goog-tree-expand-icon-minus { background-position: 0px -187px; width: 19px=
+; }
+
+.goog-tree-expand-icon-blank { background-position: 20px -180px; width: 6px=
+; }
+
+.goog-tree-item-label { color: rgb(51, 51, 51); font-size: 13px; font-weigh=
+t: 400; margin-left: 3px; padding: 1px 2px; position: relative; }
+
+.goog-tree-hide-root { display: none; }
+
+.ita-st-toggle { height: 27px; line-height: 27px; width: 300px; padding: 0p=
+x; border-radius: 2px; border: 1px solid rgb(204, 204, 204); font-weight: b=
+old; color: rgb(102, 102, 102); display: inline-block; position: relative; =
+overflow: hidden; background-image: linear-gradient(rgb(238, 238, 238), rgb=
+(224, 224, 224)); box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px inset; mar=
+gin-left: 20px; }
+
+.ita-st-on { background-image: linear-gradient(rgb(59, 147, 255), rgb(54, 1=
+37, 238)); color: rgb(255, 255, 255); width: 150px; margin-right: -2px; box=
+-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px inset; border-radius: 2px 0px 0=
+px 2px; display: inline-block; text-align: center; }
+
+.ita-st-off { display: inline-block; width: 150px; text-align: center; bord=
+er-radius: 2px 2px 0px 0px; }
+
+.ita-st-thumb { content: ""; position: absolute; display: block; top: -1px;=
+ left: -1px; height: 27px; width: 150px; border: 1px solid rgb(204, 204, 20=
+4); border-radius: 2px; box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px; bac=
+kground-image: linear-gradient(rgb(248, 248, 248), rgb(241, 241, 241)); tra=
+nsition: all 0.13s ease-out 0s; }
+
+.ita-st-toggle.ita-kd-on .ita-st-thumb { left: 149px; }
+
+.ita-st-thumb-icon { content: ""; position: absolute; display: block; top: =
+9px; left: 65px; height: 9px; width: 17px; background-image: -webkit-linear=
+-gradient(left, rgb(204, 204, 204) 50%, transparent 50%), -webkit-linear-gr=
+adient(left, rgb(204, 204, 204) 50%, transparent 50%), -webkit-linear-gradi=
+ent(left, rgb(204, 204, 204) 50%, transparent 50%), -webkit-linear-gradient=
+(left, rgb(204, 204, 204) 50%, transparent 50%), -webkit-linear-gradient(le=
+ft, rgb(204, 204, 204) 50%, transparent 50%); background-size: 2px 0px; bac=
+kground-position: 0px 0px, 0px 2px, 0px 4px, 0px 6px, 0px 8px; background-r=
+epeat: repeat-x; }
+
+.ita-st-ab { display: inline-block; min-width: 54px; border: 1px solid rgba=
+(0, 0, 0, 0.1); text-align: center; color: rgb(68, 68, 68); font-size: 11px=
+; font-weight: bold; height: 27px; padding: 0px 8px; background-color: rgb(=
+245, 245, 245); background-image: linear-gradient(rgb(245, 245, 245), rgb(2=
+41, 241, 241)); user-select: none; cursor: default; }
+
+.ita-st-ab.ita-st-ha { min-width: 10px; height: 24px; margin-bottom: 5px; }
+
+.ita-st-ab.ita-st-va { min-width: 10px; padding: 2px 6px; margin-bottom: 5p=
+x; }
+
+.ita-st-va, .ita-st-ha { border-radius: 2px; }
+
+.ita-st-c:focus { border: none; outline: none; }
+
+.ita-st-fo, .ita-st-toggle:focus, .ita-st-close:focus, .ita-st-ab:focus, .i=
+ta-st-cancel-button:focus { outline: rgb(77, 144, 254) solid 1px; }
+
+.ita-st-save-button:focus { border-color: rgb(47, 91, 183); background-colo=
+r: rgb(53, 122, 232); background-image: linear-gradient(rgb(77, 144, 254), =
+rgb(53, 122, 232)); }
+
+.ita-ppe-can, .ita-ppe-ant, .ita-ppe-can, .ita-ppe-can-list, .ita-ppe-tbl, =
+.ita-ppe-td, .ita-ppe-div, .ita-ppe-uds { font-size: inherit; text-align: i=
+nherit; background-color: inherit; }
+
+.ita-ppe-ant { color: rgb(169, 169, 169); font-size: 14px; }
+
+.ita-ppe-box { position: absolute; display: block; background-color: white;=
+ color: black; cursor: move; border: 1px solid rgb(205, 205, 205); padding:=
+ 6px; font-size: 16px; box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 16px; z-index=
+: 2147483644; text-align: justify; overflow: hidden; }
+
+.ita-ppe-box.ita-ppe-box-mobile { box-shadow: 0px 0px; display: inline-bloc=
+k; left: 0px; padding: 6px 0px; width: 100%; }
+
+.ita-ppe-can { margin: 4px; padding: 2px; line-height: 16px; height: 18px; =
+}
+
+.ita-ppe-can-list { display: block; cursor: pointer; white-space: nowrap; m=
+argin: 6px 0px 0px; padding: 0px; }
+
+.ita-ppe-box-mobile .ita-ppe-can-list { overflow-x: auto; max-width: 100%; =
+margin: 6px 0px -100px; padding: 6px 0px 106px; }
+
+.ita-ppe-cur { display: inline-block; width: 2px; height: 18px; background-=
+color: rgb(84, 189, 240); overflow: hidden; text-decoration: blink; float: =
+none; }
+
+.ita-ppe-edit { height: 20px; line-height: 20px; font-size: 18px; text-alig=
+n: inherit; background-color: inherit; padding: 0px 0px 6px; outline: none;=
+ border: none; white-space: nowrap; font-family: Arial, sans-serif; cursor:=
+ text; }
+
+.ita-ppe-div { white-space: nowrap; }
+
+.ita-ppe-box-mobile > .ita-ppe-div { font-size: 24px; overflow-x: hidden; }
+
+.ita-ppe-logo { background-image: url("https://ssl.gstatic.com/inputtools/i=
+mages/search_button_normal.png"); background-position: -197px 3px; width: 4=
+8px; height: 20px; margin: 2px; padding: 0px; float: right; }
+
+.ita-ppe-pgd, .ita-ppe-pgu { display: inline-block; margin: 6px -1px 0px 0p=
+x; width: 22px; background-image: url("https://www.gstatic.com/inputtools/i=
+mages/ita_sprite8.png"); opacity: 0.55; border: 1px solid gray; height: 18p=
+x; border-radius: 2px; transition: all 0.218s ease 0s; background-color: rg=
+b(245, 245, 245); cursor: default; }
+
+.ita-ppe-navi-box { white-space: nowrap; padding-left: 6px; }
+
+.ita-ppe-pgd { background-position: -816px -66px; }
+
+.ita-ppe-pgu { background-position: -616px -116px; }
+
+.ita-ppe-tbl { width: 100%; }
+
+.ita-ppe-tbl, .ita-ppe-td { border: none; padding: 0px; margin: 0px; }
+
+.ita-ppe-uds { border-bottom: 2px solid; margin: 0px 1px; }
+
+.ita-ppe-hlt { color: rgb(34, 34, 34); background-color: rgb(241, 241, 241)=
+; }
+
+.ita-ppe-hov { opacity: 0.9; }
+
+.ita-ppe-dis { opacity: 0.333; }
+
+.ita-ppe-dis-text { color: rgb(119, 119, 119); }
+
+.ita-isv { position: absolute; border: 0px; margin: 0px; padding: 0px; back=
+ground-repeat: repeat-x; }
+
+.ita-isv-grey { color: grey; margin-top: 0px; }
+
+.ita-isv-red { color: transparent; margin-top: -2px; background-image: url(=
+"https://ssl.gstatic.com/inputtools/images/tilde.png"); }
+
+.vk-box, .vk-btn, .vk-btn-n, .vk-cap, .vk-cap-i, .vk-t, .vk-t-btn { display=
+: inline-block; user-select: none; }
+
+.vk-box { height: auto; padding: 10px; background-color: white; border: 1px=
+ solid rgba(0, 0, 0, 0.3); z-index: 2147483644; font-family: arial, sans-se=
+rif; font-size: 14px; position: fixed; box-shadow: rgba(0, 0, 0, 0.2) 0px 4=
+px 16px; touch-action: pinch-zoom; }
+
+.vk-box-blur { opacity: 0.5; transition: opacity 0.1s linear 0s; }
+
+.vk-box.vk-min { padding: 2px; }
+
+.vk-box.vk-sf-ie { border: 1px solid rgb(204, 204, 204); }
+
+.vk-btn { border: 1px solid rgba(0, 0, 0, 0.1); width: 29px; height: 29px; =
+margin: 2px; text-align: center; vertical-align: middle; position: relative=
+; padding: 1px; min-width: 0px; max-width: 500px; min-height: 0px; max-heig=
+ht: 50px; color: rgb(68, 68, 68); background-color: rgb(245, 245, 245); bac=
+kground-image: linear-gradient(rgb(245, 245, 245), rgb(241, 241, 241)); bor=
+der-radius: 2px; }
+
+.vk-btn.vk-sf-h { border-color: rgb(198, 198, 198); color: rgb(34, 34, 34);=
+ background-color: rgb(248, 248, 248); background-image: linear-gradient(rg=
+b(248, 248, 248), rgb(241, 241, 241)); box-shadow: rgba(0, 0, 0, 0.1) 0px 1=
+px 1px; }
+
+.vk-btn.vk-sf-a { border-color: rgb(198, 198, 198); color: rgb(51, 51, 51);=
+ background-color: rgb(246, 246, 246); background-image: linear-gradient(rg=
+b(246, 246, 246), rgb(241, 241, 241)); box-shadow: rgba(0, 0, 0, 0.1) 0px 1=
+px 2px inset; }
+
+.vk-btn.vk-sf-s { border-color: rgb(204, 204, 204); color: rgb(51, 51, 51);=
+ background-color: rgb(238, 238, 238); background-image: linear-gradient(rg=
+b(238, 238, 238), rgb(224, 224, 224)); box-shadow: rgba(0, 0, 0, 0.1) 0px 1=
+px 2px inset; }
+
+.vk-cap, .vk-t { font-size: 14px; font-family: arial, sans-serif; font-weig=
+ht: normal; line-height: 25px; }
+
+.vk-cap { cursor: default; }
+
+.vk-cap.vk-sf-b, .vk-t-btn { background-repeat: no-repeat; }
+
+.vk-cap.vk-sf-b { background-image: url("https://www.gstatic.com/inputtools=
+/images/ita_sprite8.png"); width: 22px; height: 17px; opacity: 0.667; }
+
+.vk-sf-ff2 .vk-cap.vk-sf-b { display: block; position: relative; left: 6px;=
+ top: 0px; }
+
+.vk-cap.vk-sf-b.vk-sf-h { opacity: 0.9; }
+
+.vk-cap.vk-sf-b.vk-sf-c8 { background-position: -714px -16px; }
+
+.vk-cap.vk-sf-b.vk-sf-c20 { background-position: -614px -66px; }
+
+.vk-cap.vk-sf-b.vk-sf-c16 { background-position: -814px -16px; }
+
+.vk-cap.vk-sf-c273 { font-size: 14px; }
+
+.vk-cap-i { border: none; width: 20px; height: 20px; }
+
+.vk-t { height: 24px; cursor: move; padding: 0px 3px; color: rgb(136, 136, =
+136); display: inline-block; overflow: hidden; width: 100%; }
+
+.vk-t.vk-min { width: auto; }
+
+.vk-t-btns { margin: 0px; padding: 0px; position: absolute; display: inline=
+-block; white-space: nowrap; top: 0px; }
+
+.vk-t-btns.vk-min { position: relative; }
+
+.vk-t-btn { margin: 0px; background-image: url("https://www.gstatic.com/inp=
+uttools/images/ita_sprite8.png"); opacity: 0.4; height: 14px !important; wi=
+dth: 14px !important; }
+
+.vk-t-btn.vk-sf-hp { background-position: -670px -70px; }
+
+.vk-t-btn.vk-sf-min { background-position: -720px -70px; }
+
+.vk-t-btn.vk-sf-max { background-position: -770px -70px; }
+
+.vk-t-btn.vk-sf-cl { background-position: -670px -20px; }
+
+.vk-t-btn.vk-sf-th { opacity: 1; }
+
+.vk-t-btn-o { padding: 13px 4px 8px; cursor: default; display: inline-block=
+; position: relative; }
+
+.vk-t-btn-o.vk-min { padding: 2px; }
+
+.vk-t-btn-o.vk-sf-hp { cursor: pointer; }
+
+.vk-ea-l { margin-right: 32px; }
+
+.vk-ea-r { margin-left: 32px; }
+
+.vk-ss { margin: 0px 5px; }
+
+.vk-l-i { pointer-events: none; text-decoration: none; font-weight: bold; c=
+olor: rgb(0, 0, 0) !important; }
+
+.vk-l-a { color: rgb(0, 0, 255); }
+
+.ita-voice-panel { position: fixed; border-radius: 100%; background-color: =
+rgb(255, 255, 255); padding: 50px; }
+
+.ita-voice-mic-ing { background: url("https://ssl.gstatic.com/inputtools/im=
+ages/voice_speaking.png"); }
+
+.ita-voice-mic-on { background: url("https://ssl.gstatic.com/inputtools/ima=
+ges/voice_enabled.png"); }
+
+.ita-voice-mic-off { background: url("https://ssl.gstatic.com/inputtools/im=
+ages/voice_disabled.png"); }
+
+.ita-voice-opacity { animation-iteration-count: infinite; cursor: pointer; =
+width: 50px; height: 50px; opacity: 1; position: absolute; z-index: 1050001=
+; background-size: 50px 50px; }
+
+.ita-voice-level { background-color: rgb(238, 238, 238); border-radius: 100=
+%; display: inline-block; height: 50px; width: 50px; opacity: 1; z-index: 1=
+050000; margin: 0px; }
+
+.ita-hwt-ime { overflow: hidden; width: 425px; height: 297px; background: r=
+gb(255, 255, 255); touch-action: pinch-zoom; }
+
+.ita-hwt-ime-st { position: fixed; opacity: 0.5; box-shadow: rgba(0, 0, 0, =
+0.2) 0px 4px 16px; border: 1px solid rgb(204, 204, 204); transition: opacit=
+y 0.1s linear 0s; z-index: 2147483640; }
+
+.ita-hwt-ime-full { width: auto !important; left: 2px !important; right: 2p=
+x !important; }
+
+.ita-hwt-ime-opaque { opacity: 0.99 !important; }
+
+.ita-hwt-ime-init-opaque { opacity: 0.99 !important; }
+
+.ita-hwt-ime-hover { opacity: 0.99; transition: opacity 0.1s linear 0s; }
+
+canvas.ita-hwt-canvas { cursor: url("https://ssl.gstatic.com/inputtools/ima=
+ges/pencil.png") 0 10, auto; vertical-align: bottom; touch-action: none; }
+
+.ita-hwt-grip { position: absolute; cursor: move; top: 0px; }
+
+.ita-hwt-ltr .ita-hwt-grip { left: 0px; }
+
+.ita-hwt-rtl .ita-hwt-grip { right: 0px; }
+
+.ita-hwt-close { background-position: -660px -10px; background-color: white=
+; width: 30px; height: 30px; position: absolute; top: 0px; cursor: pointer;=
+ }
+
+.ita-hwt-ltr .ita-hwt-close { right: 0px; }
+
+.ita-hwt-rtl .ita-hwt-close { left: 0px; }
+
+.ita-hwt-candidates { border-top: 1px solid rgb(204, 204, 204); background:=
+ rgb(255, 255, 255); text-align: left; white-space: nowrap; }
+
+.ita-hwt-candidate { display: inline-block; white-space: nowrap; height: 32=
+px; line-height: 24px; padding: 6px 18px 3px; border-right: 1px solid rgb(2=
+04, 204, 204); font-family: arial, verdana, sans-serif; font-size: small; c=
+olor: rgb(34, 34, 34); cursor: pointer; }
+
+.ita-hwt-selected { color: rgb(68, 68, 68); }
+
+.ita-hwt-candidate-hover { background-color: rgb(240, 240, 240); color: rgb=
+(68, 68, 68); }
+
+.ita-hwt-candidate:active { background-color: rgb(224, 224, 224); color: rg=
+b(68, 68, 68); }
+
+.ita-hwt-disabled { opacity: 0.5; }
+
+.ita-hwt-buttons { background-color: rgb(240, 240, 240); height: 60px; bord=
+er-top: 1px solid rgb(204, 204, 204); }
+
+.ita-hwt-button { display: inline-block; vertical-align: top; }
+
+.ita-hwt-backspace { margin: 10px; width: 24px !important; height: 40px !im=
+portant; }
+
+.ita-hwt-backspace-img { background-position: -714px -118px; width: 18px; h=
+eight: 14px; margin: 13px 4px; }
+
+.ita-hwt-space { margin: 10px 0px; height: 24px; width: 296px; line-height:=
+ 24px; font-family: arial, verdana, sans-serif; font-size: small; text-alig=
+n: center; padding: 8px 0px !important; }
+
+.ita-hwt-enter { margin: 10px; width: 24px !important; height: 40px !import=
+ant; }
+
+.ita-hwt-enter-img { margin: 13px 4px; }
+
+.ita-hwt-language { position: absolute; right: 0px; bottom: 0px; width: aut=
+o; height: auto; font-size: small; color: rgb(117, 144, 212); }
+
+.ita-hwt-clear-time { position: absolute; right: 30px; bottom: 0px; width: =
+auto; height: auto; font-size: small; color: rgb(117, 144, 212); cursor: po=
+inter; }
+
+.ita-hwt-insert-time { position: absolute; right: 60px; bottom: 0px; width:=
+ auto; height: auto; font-size: small; color: rgb(117, 144, 212); cursor: p=
+ointer; }
+
+.ita-hwt-enter-img-dark { background-position: -768px -120px; width: 14px; =
+height: 10px; }
+
+.ita-hwt-enter-img-white { background-position: -818px -120px; width: 14px;=
+ height: 10px; }
+
+.ita-hwt-grip { background-position: -700px -160px; width: 47px; height: 29=
+px; }
+
+.ita-hwt-grip-hover { background-position: -650px -160px; }
+
+.ita-hwt-grip:active { background-position: -600px -160px; }
+
+.ita-hwt-jfk { border-radius: 2px; cursor: default; font-size: 11px; font-w=
+eight: bold; text-align: center; white-space: nowrap; padding: 0px 8px; }
+
+.ita-hwt-jfk-hover { box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 1px; }
+
+.ita-hwt-jfk-standard { box-shadow: none; background-color: rgb(245, 245, 2=
+45); background-image: linear-gradient(rgb(245, 245, 245), rgb(241, 241, 24=
+1)); color: rgb(68, 68, 68); border: 1px solid rgba(0, 0, 0, 0.1); }
+
+.ita-hwt-jfk-standard.ita-hwt-jfk-hover { box-shadow: none; background-colo=
+r: rgb(248, 248, 248); background-image: linear-gradient(rgb(248, 248, 248)=
+, rgb(241, 241, 241)); border: 1px solid rgb(198, 198, 198); color: rgb(51,=
+ 51, 51); }
+
+.ita-hwt-jfk-action { box-shadow: none; background-color: rgb(77, 144, 254)=
+; background-image: linear-gradient(rgb(77, 144, 254), rgb(71, 135, 237)); =
+border: 1px solid rgb(48, 121, 237); color: rgb(255, 255, 255); }
+
+.ita-hwt-jfk-action.ita-hwt-jfk-hover { box-shadow: none; background-color:=
+ rgb(53, 122, 232); background-image: linear-gradient(rgb(77, 144, 254), rg=
+b(53, 122, 232)); border: 1px solid rgb(47, 91, 183); }
+
+.ita-hwt-butterbar { position: absolute; left: 0px; bottom: 100px; border-r=
+adius: 2px; box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 4px; border-style: solid=
+; border-width: 0px; font-size: 11px; height: 0px; opacity: 0; visibility: =
+hidden; overflow: hidden; padding: 0px; margin: 10px; text-align: center; b=
+ackground-color: rgb(249, 237, 190); border-color: rgb(240, 195, 109); colo=
+r: rgb(51, 51, 51); }
+
+.ita-hwt-butterbar.shown { transition: opacity 0.218s ease 0s; border-width=
+: 1px; height: 14px; opacity: 1; visibility: visible; padding: 2px 16px; }
+
+.ita-kd-btn-zh { background-position: -514px -18px; }
+
+.ita-kd-btn-en { background-position: -564px -18px; }
+
+.ita-kd-btn-dbc { background-position: -514px -68px; }
+
+.ita-kd-btn-sbc { background-position: -564px -68px; }
+
+.ita-kd-btn-zh_pun { background-position: -514px -118px; }
+
+.ita-kd-btn-en_pun { background-position: -564px -118px; }
+
+.ita-kd-arrow { background-position: -620px -218px; width: 12px; height: 15=
+px; }
+
+.ita-kd-floating-bar-icon { background-position: -670px -116px; width: 12px=
+; height: 15px; }
+
+.ita-kd-img { background-image: url("https://www.gstatic.com/inputtools/ima=
+ges/ita_sprite8.png"); background-repeat: no-repeat; }
+
+@media (min-resolution: 144dpi), (-webkit-min-device-pixel-ratio: 1.5) {
+  .ita-kd-img { background-image: url("https://www.gstatic.com/inputtools/i=
+mages/ita_sprite8_2x.png"); background-size: 850px 250px; }
+}
+
+.ita-kd-icon-button.ita-kd-left { border-radius: 2px 0px 0px 2px; }
+
+.ita-kd-icon-button.ita-kd-right, .ita-kd-icon-button.ita-kd-mid { margin-l=
+eft: -1px; }
+
+.ita-kd-icon-button.ita-kd-single { border-radius: 2px; }
+
+.ita-kd-icon-button { display: inline-block; min-width: 54px; text-align: c=
+enter; color: rgb(68, 68, 68); font-size: 11px; font-weight: bold; height: =
+27px; padding: 0px 8px; margin: 0px; transition: all 0.218s ease 0s; user-s=
+elect: none; cursor: default; }
+
+.ita-kd-inputtools-div { display: table; white-space: nowrap; }
+
+.ita-kd-inputtools-div .ita-kd-icon-button { float: left; position: relativ=
+e; z-index: 1; }
+
+::-webkit-input-placeholder { color: rgb(153, 153, 153); }
+
+.ita-kd-icon-button.ita-kd-small { min-width: 33px; width: 33px; padding: 0=
+px; }
+
+.ita-kd-icon-button.ita-kd-small.ita-kd-mobile { height: 30px; width: 44px;=
+ }
+
+.ita-kd-icon-button.ita-kd-dropdown { min-width: 18px; width: 18px; padding=
+: 0px; }
+
+.ita-kd-icon-button.ita-kd-dropdown.ita-kd-mobile { height: 30px; width: 36=
+px; }
+
+.ita-kd-icon-button.ita-kd-floating-bar { min-width: 14px; width: 14px; pad=
+ding: 0px; cursor: move; }
+
+.ita-kd-icon { width: 23px; height: 16px; }
+
+.ita-kd-icon-span { display: inline-block; margin: 6px 0px 0px; opacity: 0.=
+26; vertical-align: middle; }
+
+.ita-kd-arrow.ita-kd-icon-span, .ita-kd-statusbar-icon, .ita-kd-icon-button=
+.ita-kd-selected .ita-kd-icon-span { opacity: 0.54; }
+
+.ita-kd-icon-button:focus { outline: none; }
+
+.ita-kd-statusbar { box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 4px; border-radi=
+us: 3px; white-space: nowrap; direction: ltr; position: fixed; background-c=
+olor: rgb(238, 238, 238); z-index: 2147483643; }
+
+.ita-kd-statusbar-table { padding: 0px; margin: 0px; border: none; }
+
+.ita-kd-separator { border-top: 1px solid rgb(235, 235, 235); margin-top: 5=
+px; margin-bottom: 6px; }
+
+.ita-kd-inputtool-icon:focus { margin-right: 1px; }
+
+.ita-kd-dropdown-menu { background: rgb(255, 255, 255); border: 1px solid r=
+gba(0, 0, 0, 0.2); padding: 6px 0px; margin: 0px; white-space: nowrap; z-in=
+dex: 2147483645; transition: opacity 0.218s ease 0s; position: absolute; }
+
+.ita-kd-dropdown-menu-mobile { position: absolute; top: 0px; left: 0px; bac=
+kground-color: rgba(199, 200, 200, 0.5); width: 100%; height: 100%; z-index=
+: 100; }
+
+.ita-kd-dropdown-menu-mobile > .ita-kd-dropdown-menu { margin: auto; max-wi=
+dth: 600px; position: relative; top: 50%; transform: translateY(-50%); }
+
+.ita-kd-dropdown-menu:focus { outline: none; }
+
+.ita-kd-dropdown-menu.ita-kd-ie { border: 1px solid rgb(204, 204, 204); wid=
+th: 260px; }
+
+.ita-kd-menuitem { display: block; padding: 6px 38px 6px 8px; position: rel=
+ative; color: rgb(51, 51, 51); font-size: 13px; height: 16px; font-weight: =
+normal; cursor: default; }
+
+.ita-kd-dropdown-menu-mobile .ita-kd-menuitem { padding-top: 16px; }
+
+.ita-kd-menuitem-inputtool-icon { width: 23px; height: 16px; display: inlin=
+e-block; opacity: 0.54; position: relative; top: 3px; }
+
+.ita-kd-menuitem-inputtool-name { line-height: 17px; padding: 0px 6px; }
+
+.ita-kd-menuitem-setting { line-height: 17px; padding: 0px 22px; }
+
+.ita-kd-menuitem-hover { background-color: rgb(241, 241, 241) !important; c=
+olor: rgb(34, 34, 34) !important; }
+
+.ita-kd-menuitem.ita-kd-selected .ita-kd-menuitem-inputtool-icon { opacity:=
+ 0.54; }
+
+.ita-kd-menuitem .ita-kd-checkbox { display: inline-block; width: 22px; hei=
+ght: 16px; }
+
+.ita-kd-menuitem.ita-kd-selected .ita-kd-checkbox { background-image: url("=
+https://www.gstatic.com/inputtools/images/ita_sprite8.png"); background-pos=
+ition: -614px -14px; }
+
+@media (min-resolution: 144dpi), (-webkit-min-device-pixel-ratio: 1.5) {
+  .ita-kd-menuitem.ita-kd-selected .ita-kd-checkbox { background-image: url=
+("https://www.gstatic.com/inputtools/images/ita_sprite8_2x.png"); backgroun=
+d-size: 850px 250px; }
+}
+
+.kd-bubble { background: rgb(249, 237, 190); outline: rgb(240, 195, 109) so=
+lid 1px; box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 4px; padding: 16px; border-=
+radius: 2px; width: 300px; }
+
+.kd-bubble a { text-decoration: none; color: rgb(17, 85, 204); cursor: poin=
+ter; }
+
+.kd-bubble p { color: rgb(102, 102, 102); margin: 0px; font-size: 13px; lin=
+e-height: 18px; }
+
+p.kd-bubble-links { margin-top: 10px; }
+
+.kd-bubble-pointer { outline: none; display: block; position: absolute; top=
+: -11px; left: 24px; margin: 0px 0px 0px -5px; width: 17px; height: 11px; b=
+ackground: url("image/bubble_point_yellow.png"); }
+------MultipartBoundary--lSfVWKZI6YJ338Ig6IRDsvaBCzcBD8k2716qHgdeEq------
